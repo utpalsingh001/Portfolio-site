@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utpal Singh | Cybersecurity Professional</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link id="theme-style" rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Professional Background -->
+  <div class="bg-gradient"></div>
+  <div class="bg-pattern"></div>
+  <div class="bg-overlay"></div>
+
+  <main>
+
+    <!-- 
+      - #SIDEBAR - Professional Card
+    -->
+    <aside class="sidebar" data-sidebar data-aos="fade-right" data-aos-duration="1000">
+      <div class="sidebar-header">
+        <div class="sidebar-status">
+          <span class="status-indicator"></span>
+          <span class="status-text">Available for opportunities</span>
+        </div>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch theme">
+          <i class="fas fa-sun"></i>
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="utpal-pic.jpeg" alt="Utpal Singh">
+          <div class="avatar-ring"></div>
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name">Utpal Singh</h1>
+          <p class="title">Cybersecurity & Forensics Specialist</p>
+          <div class="badge-container">
+            <span class="badge">
+              <i class="fas fa-shield-alt"></i> Memory Forensics
+            </span>
+            <span class="badge">
+              <i class="fas fa-microchip"></i> AI Security
+            </span>
+            <span class="badge">
+              <i class="fas fa-brain"></i> Malware Analysis
+            </span>
+          </div>
+        </div>
+
+        <button class="expand-btn" data-sidebar-btn>
+          <span>View Contact</span>
+          <i class="fas fa-arrow-down"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-contact">
+        <div class="separator"></div>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:utpal.rajput152@gmail.com" class="contact-value">utpal.rajput152@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">PHONE</span>
+              <a href="tel:+916395038528" class="contact-value">+91 63950 38528</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">LOCATION</span>
+              <span class="contact-value">Punjab, India</span>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">EDUCATION</span>
+              <span class="contact-value">B.Tech CSE, LPU '27</span>
+              <!-- <span class="contact-sub">CGPA: 6.8</span> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="social-links">
+          <a href="https://github.com/utpalsingh001" target="_blank" class="social-link">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/utpal-singh001/" target="_blank" class="social-link">
+            <i class="fab fa-linkedin-in"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="#" target="_blank" class="social-link">
+            <i class="fab fa-twitter"></i>
+            <span>Twitter</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 
+      - #MAIN CONTENT
+    -->
+    <div class="main-content">
+
+      <!-- 
+        - #NAVBAR
+      -->
+      <nav class="navbar" data-aos="fade-down" data-aos-duration="800">
+        <div class="nav-brand">
+          <span class="brand-dot"></span>
+          <span class="brand-text">utpal@forensics:~$</span>
+        </div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button class="nav-link active" data-nav-link="about">About</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-nav-link="resume">Resume</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-nav-link="projects">Projects</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-nav-link="certifications">Certifications</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-nav-link="contact">Contact</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 
+        - #ABOUT
+      -->
+      <article class="about active" data-page="about">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">About Me</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-icon">
+              <i class="fas fa-user-shield"></i>
+            </div>
+            <h3>Who I Am</h3>
+            <p>Cybersecurity researcher specializing in memory forensics, malware analysis, and AI-powered security tools. Currently pursuing B.Tech in Computer Science at LPU with focus on digital forensics and threat detection.</p>
+          </div>
+
+          <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>My Approach</h3>
+            <p>Combining traditional forensic techniques with cutting-edge AI/ML to automate and enhance security investigations. Developed tools to help security analysts identify threats 10x faster.</p>
+          </div>
+
+          <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>Key Achievements</h3>
+            <p>DRDO Research Intern, 5-Star Java on HackerRank, 100+ LeetCode problems solved, Android Development certification from W3grads.</p>
+          </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="skills-section" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="section-subtitle">Technical Expertise</h3>
+          
+          <div class="skills-grid">
+            <div class="skill-category">
+              <div class="category-title">
+                <i class="fas fa-code"></i>
+                <h4>Languages</h4>
+              </div>
+              <div class="skill-items">
+                <span class="skill-item">C</span>
+                <span class="skill-item">C++</span>
+                <span class="skill-item">Java</span>
+                <span class="skill-item">Python</span>
+                <span class="skill-item">Bash</span>
+                <span class="skill-item">PowerShell</span>
+                <span class="skill-item">SQL</span>
+                <span class="skill-item">Assembly</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <div class="category-title">
+                <i class="fas fa-shield-hal"></i>
+                <h4>Forensics & Security</h4>
+              </div>
+              <div class="skill-items">
+                <span class="skill-item">Volatility</span>
+                <span class="skill-item">Memory Forensics</span>
+                <span class="skill-item">Malware Analysis</span>
+                <span class="skill-item">Network Security</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <div class="category-title">
+                <i class="fas fa-tools"></i>
+                <h4>Tools & Platforms</h4>
+              </div>
+              <div class="skill-items">
+                <span class="skill-item">Linux</span>
+                <span class="skill-item">Docker</span>
+                <span class="skill-item">Git</span>
+                <span class="skill-item">VS Code</span>
+                <span class="skill-item">VLLM</span>
+                <span class="skill-item">Android Studio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 
+        - #RESUME - WITH DRDO AS FEATURED INTERNSHIP
+      -->
+      <article class="resume" data-page="resume">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">Resume</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Left Column: EXPERIENCE (DRDO Internship Featured) -->
+          <div class="resume-column" data-aos="fade-up" data-aos-delay="100">
+            <div class="column-header">
+              <i class="fas fa-briefcase"></i>
+              <h3>Experience</h3>
+            </div>
+            
+            <div class="timeline">
+              <!-- DRDO INTERNSHIP - FEATURED WITH RED ACCENT -->
+              <div class="timeline-item featured">
+                <div class="timeline-dot featured-dot"></div>
+                <div class="timeline-content featured-content">
+                  <span class="timeline-badge">INTERNSHIP</span>
+                  <span class="timeline-date">Aug 2025 - Jan 2026</span>
+                  <h4>Research Intern - Memory Forensics</h4>
+                  <p class="timeline-org">Defence Research & Development Organisation (DRDO)</p>
+                  <ul class="timeline-bullets">
+                    <li>Developed AI-powered memory forensics model using Volatility Framework and VLLM for automated Windows malware analysis</li>
+                    <li>Integrated forensic tools with Open-Web UI, creating intuitive interface for security investigators</li>
+                    <li>Implemented before-and-after memory state comparison to detect process injection, hidden artifacts, and abnormal behaviors</li>
+                    <li>Presented technical findings to senior researchers and contributed to ongoing cybersecurity projects</li>
+                  </ul>
+                  <div class="timeline-tags">
+                    <span>Volatility</span>
+                    <span>VLLM</span>
+                    <span>Python</span>
+                    <span>Memory Forensics</span>
+                    <span>AI/ML</span>
+                    <span>Open-WebUI</span>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- W3grads Training -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-badge">TRAINING</span>
+                  <span class="timeline-date">Jun 2025 - Jul 2025</span>
+                  <h4>Android Development with Java</h4>
+                  <p class="timeline-org">W3grads & The Angaar Batch</p>
+                  <ul class="timeline-bullets">
+                    <li>Completed intensive industrial training in Android SDK, Java, and Firebase</li>
+                    <li>Built fully functional mobile applications with XML layouts and Material Design principles</li>
+                    <li>Implemented activities, fragments, real-time database, and app deployment workflow</li>
+                  </ul>
+                  <div class="timeline-tags">
+                    <span>Java</span>
+                    <span>Android SDK</span>
+                    <span>Firebase</span>
+                    <span>XML</span>
+                    <span>Material Design</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: EDUCATION & CERTIFICATIONS -->
+          <div class="resume-column" data-aos="fade-up" data-aos-delay="200">
+            <div class="column-header">
+              <i class="fas fa-graduation-cap"></i>
+              <h3>Education</h3>
+            </div>
+            
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2024 - Present</span>
+                  <h4>B.Tech Computer Science</h4>
+                  <p class="timeline-org">Lovely Professional University</p>
+                  <p class="timeline-desc">Specialization: Cybersecurity, Digital Forensics, AI/ML</p>
+                </div>
+              </div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2022 - 2024</span>
+                  <h4>Diploma in Computer Science</h4>
+                  <p class="timeline-org">Lovely Professional University</p>
+                  <p class="timeline-desc">Programming Fundamentals, Web Technologies, DBMS</p>
+                </div>
+              </div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2021 - 2022</span>
+                  <h4>Intermediate (12th)</h4>
+                  <p class="timeline-org">Sanskar Academy Inter College, Meerut</p>
+                  <p class="timeline-desc">Science Stream</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="column-header" style="margin-top: 40px;">
+              <i class="fas fa-certificate"></i>
+              <h3>Certifications</h3>
+            </div>
+            
+            <div class="cert-compact-list">
+              <div class="cert-compact-item">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                  <h4>Memory Forensics using Volatility & LLM</h4>
+                  <p>DRDO • Advanced Training Certificate</p>
+                </div>
+              </div>
+              <div class="cert-compact-item">
+                <i class="fas fa-mobile-alt"></i>
+                <div>
+                  <h4>Android Development with Java</h4>
+                  <p>W3grads • Industrial Training</p>
+                </div>
+              </div>
+              <div class="cert-compact-item">
+                <i class="fas fa-network-wired"></i>
+                <div>
+                  <h4>The Bits and Bytes of Computer Networking</h4>
+                  <p>Google • Certified</p>
+                </div>
+              </div>
+              <div class="cert-compact-item">
+                <i class="fas fa-sitemap"></i>
+                <div>
+                  <h4>Data Structure</h4>
+                  <p>Coursera • Certified</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="column-header" style="margin-top: 40px;">
+              <i class="fas fa-trophy"></i>
+              <h3>Achievements</h3>
+            </div>
+            
+            <div class="achievements-compact-grid">
+              <div class="achievement-compact-card">
+                <i class="fas fa-star"></i>
+                <div>
+                  <h4>5-Star Java Badge</h4>
+                  <p>HackerRank • Sep 2025</p>
+                </div>
+              </div>
+              <div class="achievement-compact-card">
+                <i class="fas fa-code"></i>
+                <div>
+                  <h4>100+ Problems Solved</h4>
+                  <p>LeetCode • Dec 2025</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 
+        - #PROJECTS
+      -->
+      <article class="projects" data-page="projects">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: MemForensics AI Model (DRDO Internship Project) -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-header">
+              <div class="project-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <span class="project-badge">DRDO Internship</span>
+            </div>
+            <h3 class="project-title">MemForensics AI Model</h3>
+            <p class="project-period">Aug 2025 - Jan 2026</p>
+            <ul class="project-features">
+              <li>AI-powered model for automated Windows memory malware analysis using Volatility MCP and VLLM</li>
+              <li>Integrated with Open-Web UI for intuitive forensic investigations</li>
+              <li>Enabled before-and-after memory state comparison to identify suspicious processes and IOCs</li>
+              <li>Automated detection of process injection, hidden artifacts, and abnormal memory behaviors</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>VLLM</span>
+              <span>Volatility</span>
+              <span>Open-WebUI</span>
+              <span>AI/ML</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/utpalsingh001" class="project-link">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="https://github.com/utpalsingh001" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Case Study
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2: Diff-Analyzer -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-header">
+              <div class="project-icon">
+                <i class="fas fa-code-branch"></i>
+              </div>
+              <span class="project-badge">Forensics Tool</span>
+            </div>
+            <h3 class="project-title">Diff-Analyzer</h3>
+            <p class="project-period">Nov 2025 - Jan 2026</p>
+            <ul class="project-features">
+              <li>Python-based differential analysis tool for comparing memory forensics results from multiple time states</li>
+              <li>Accepts two JSON outputs from memory dumps and generates detailed comparison reports</li>
+              <li>Shows added, deleted, and modified processes, registry keys, network connections, and loaded modules</li>
+              <li>Streamlines forensic workflows by automating manual comparison tasks for security analysts</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>JSON</span>
+              <span>Volatility</span>
+              <span>Data Analysis</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/utpalsingh001" class="project-link">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="https://github.com/utpalsingh001" class="project-link">
+                <i class="fas fa-file-alt"></i> Documentation
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 
+        - #CERTIFICATIONS
+      -->
+      <article class="certifications" data-page="certifications">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">Certifications</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="cert-content">
+              <h4>Memory Forensics using Volatility and LLM</h4>
+              <p class="cert-issuer">DRDO</p>
+              <p class="cert-date">Aug 2025 - Jan 2026</p>
+            </div>
+          </div>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="cert-content">
+              <h4>Android Development with Java</h4>
+              <p class="cert-issuer">W3grads</p>
+              <p class="cert-date">Jun 2025 - Jul 2025</p>
+            </div>
+          </div>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="cert-icon">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <div class="cert-content">
+              <h4>The Bits and Bytes of Computer Networking</h4>
+              <p class="cert-issuer">Google</p>
+              <p class="cert-date">Apr 2024 - May 2024</p>
+            </div>
+          </div>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="cert-icon">
+              <i class="fas fa-sitemap"></i>
+            </div>
+            <div class="cert-content">
+              <h4>Data Structure</h4>
+              <p class="cert-issuer">Coursera</p>
+              <p class="cert-date">Oct 2023 - Nov 2023</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 
+        - #CONTACT
+      -->
+      <article class="contact" data-page="contact">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-info-section" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-card">
+              <i class="fas fa-envelope"></i>
+              <h4>Email</h4>
+              <a href="mailto:utpal.rajput152@gmail.com">utpal.rajput152@gmail.com</a>
+              <span class="response-time">Reply within 24 hours</span>
+            </div>
+            
+            <div class="info-card">
+              <i class="fas fa-phone-alt"></i>
+              <h4>Phone</h4>
+              <a href="tel:+916395038528">+91 63950 38528</a>
+              <span class="response-time">Available 9AM - 6PM IST</span>
+            </div>
+            
+            <div class="info-card">
+              <i class="fas fa-location-dot"></i>
+              <h4>Location</h4>
+              <p>Punjab, India</p>
+              <span class="response-time">Open to remote work</span>
+            </div>
+          </div>
+
+          <div class="contact-form-section" data-aos="fade-up" data-aos-delay="200">
+            <h3>Send a Message</h3>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" placeholder="Your Name" required>
+                  <i class="fas fa-user"></i>
+                </div>
+                <div class="form-group">
+                  <input type="email" placeholder="Your Email" required>
+                  <i class="fas fa-envelope"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Subject">
+                <i class="fas fa-tag"></i>
+              </div>
+              <div class="form-group">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <i class="fas fa-comment"></i>
+              </div>
+              <button type="submit" class="submit-btn">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2026 Utpal Singh. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/utpalsingh001" target="_blank">GitHub</a>
+        <span>•</span>
+        <a href="https://www.linkedin.com/in/utpal-singh001/" target="_blank">LinkedIn</a>
+        <span>•</span>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
